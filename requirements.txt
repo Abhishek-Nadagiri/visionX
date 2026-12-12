@@ -1,0 +1,9 @@
+streamlit
+ultralytics
+opencv-python-headless
+pillow
+numpy
+yt-dlp
+requests
+imageio-ffmpeg
+pandas
